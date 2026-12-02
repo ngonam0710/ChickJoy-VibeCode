@@ -1,4 +1,4 @@
-# ChickJoy Việt Nam — Fast Food Ordering Web App
+# McDono Việt Nam — Fast Food Ordering Web App
 
 Trang web đặt món trực tuyến lấy cảm hứng từ phong cách chuỗi cửa hàng thức ăn nhanh hiện đại, được xây dựng hoàn toàn bằng HTML5, CSS3 và Vanilla JavaScript (không cần cài đặt framework hay build tools).
 
